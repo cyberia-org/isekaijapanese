@@ -98,7 +98,8 @@ pub const VIDEOS: &[VideoLesson] = &[
         published: "2026-12-09",
         category: "Immersion",
         title: "Treasure Hunt in Shashingo (EN/日本語)",
-        summary: "Learn everyday Japanese vocabulary through photography and exploration in Shashingo.",
+        summary:
+            "Learn everyday Japanese vocabulary through photography and exploration in Shashingo.",
     },
 ];
 
