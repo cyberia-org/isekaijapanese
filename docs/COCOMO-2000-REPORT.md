@@ -44,3 +44,36 @@
 | COCOMO II.2000 — Nominal | 1.230 | 3.69 | 561.1 | 5.56 | 0.66 | **$41,531** | **35,30,103** |
 | COCOMO II.2000 — Classical Calibrated | 1.230 | 1.74 | 265.0 | 4.38 | 0.40 | **$19,616** | **16,67,320** |
 | **COCOMO II.2000 — AI-Tools Calibrated** | **1.230** | **0.78** | **119.2** | **3.40** | **0.23** | **$8,822** | **7,49,843** |
+
+<!-- BEGIN_BRAIN_DATA_ADDENDUM -->
+
+---
+
+## Antigravity Brain Data & AI Session Telemetry (`COCOMO II.2000 AI-Tools Calibrated Addendum`)
+
+> Measured from `/home/userland/.gemini/antigravity-cli/brain` across **2** attributed AI session(s) and enriched via `gh` for `cyberia-org/isekaijapanese`.
+
+| Metric | Value |
+| :--- | ---: |
+| **GitHub Repository (`gh`)** | [`cyberia-org/isekaijapanese`](https://github.com/cyberia-org/isekaijapanese) (Public, `225 KB` on GitHub) |
+| **Primary Language (`gh`)** | `HTML` |
+| **Attributed AI Sessions** | **2** |
+| **Deduplicated Brain Data** | **0.75 MB** (`767.7 KB`) |
+| **Raw Brain On-Disk Footprint** | 0.97 MB (`997.6 KB`) |
+| **Estimated AI Tokens (`chars / 4`)** | **13,577** tokens |
+| **Recorded Tool Calls** | 0 |
+| **Brain Density (`KB / Code SLOC`)** | `0.72 KB/SLOC` (`12.7 tokens/SLOC`) |
+| **Brain-to-GitHub Repo Size Ratio** | `3.41x` |
+| **COCOMO II.2000 AI-Tools Calibrated Cost** | **$7,247** (`6,16,014 INR`, `0.64 PM`) |
+| **Brain-Weighted Pro LLM Allocation (0.88% share)** | **$3** (`264 INR`) |
+
+### Brain Data Category Breakdown (Deduplicated)
+
+| Brain Category | Size (KB) | Size (MB) | Share |
+| :--- | ---: | ---: | ---: |
+| Transcripts (`transcript_full.jsonl`) | 114.9 KB | 0.11 MB | 15.0% |
+| Steps, Tasks & Messages | 61.1 KB | 0.06 MB | 8.0% |
+| Scratch Scripts (`scratch/`) | 87.4 KB | 0.09 MB | 11.4% |
+| Artifacts & Media (`.md`, `.png`, `.jpg`) | 504.4 KB | 0.49 MB | 65.7% |
+
+<!-- END_BRAIN_DATA_ADDENDUM -->
