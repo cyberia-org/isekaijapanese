@@ -1,0 +1,15 @@
+{
+  "name": "isekai-wasm",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "isekai_wasm_bg.wasm",
+    "isekai_wasm.js",
+    "isekai_wasm.d.ts"
+  ],
+  "main": "isekai_wasm.js",
+  "types": "isekai_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COCOMO II.2000 Report — 🌸 Isekai Japanese School</title>
+  <style>
+    :root { --bg:#0d0b1a; --card:#18142c; --border:rgba(244,114,182,0.28); --text:#fdf4ff; --muted:#e2d9f3; --accent:#facc15; --emerald:#34d399; --hi:rgba(244,114,182,0.14); }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    .wrap { max-width:1060px; margin:0 auto; padding:2rem 1.25rem 3.5rem; }
+    a { color:#fde047; text-decoration:none; } a:hover { text-decoration:underline; }
+    .nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; margin-bottom:1.5rem; font-size:.92rem; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:1.25rem; margin-bottom:1.25rem; }
+    h1 { margin:.2rem 0 .5rem; font-size:1.65rem; }
+    h2 { margin:1.6rem 0 .7rem; font-size:1.18rem; color:#fde047; }
+    p.sub { color:var(--muted); margin:.25rem 0 1rem; }
+    .table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    table { width:100%; border-collapse:collapse; font-size:.9rem; }
+    th, td { padding:.55rem .65rem; border-bottom:1px solid var(--border); text-align:left; }
+    th { color:var(--muted); font-weight:600; white-space:nowrap; }
+    .num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+    tr.highlight { background:var(--hi); }
+    code { background:#231d42; padding:.12rem .35rem; border-radius:4px; font-size:.86em; color:var(--emerald); }
+    @media (max-width:520px) { .wrap { padding:1.25rem .85rem 2.5rem; } .card { padding:.9rem; } table { font-size:.82rem; } th, td { padding:.45rem .5rem; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <a href="./index.html">&larr; Back to 🌸 Isekai Japanese School</a>
+      <a href="https://github.com/cyberia-org/isekaijapanese/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener">View Markdown Report on GitHub &rarr;</a>
+    </div>
+
+    <div class="card">
+      <h1>COCOMO II.2000 &amp; COCOMO 81 Engineering Report</h1>
+      <p class="sub"><strong>Isekai Japanese School</strong> (<code>cyberia-org/isekaijapanese</code>) &middot; Pure Rust + WebAssembly (GitHub Pages) &middot; Exchange rate: <code>85 INR = 1 USD</code></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Executive Metric</th><th class="num">Code &amp; Configs Only</th><th class="num">All Tracked Text</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Codebase Size</strong></td><td class="num"><strong>1,190 SLOC</strong> (10 files)</td><td class="num"><strong>1,230 SLOC</strong> (13 files)</td></tr>
+            <tr><td><strong>COCOMO II.2000 &mdash; Nominal</strong></td><td class="num">3.56 PM &middot; 5.50 mo &middot; <strong>$40,048</strong> (34,04,064 INR)</td><td class="num">3.69 PM &middot; 5.56 mo &middot; <strong>$41,531</strong> (35,30,103 INR)</td></tr>
+            <tr><td><strong>COCOMO II.2000 &mdash; Classical Calibrated</strong></td><td class="num">1.68 PM &middot; 4.33 mo &middot; <strong>$18,915</strong> (16,07,790 INR)</td><td class="num">1.74 PM &middot; 4.38 mo &middot; <strong>$19,616</strong> (16,67,320 INR)</td></tr>
+            <tr class="highlight"><td><strong>COCOMO II.2000 &mdash; AI-Tools Calibrated</strong></td><td class="num">0.76 PM &middot; 3.36 mo &middot; <strong>$8,507</strong> (7,23,071 INR)</td><td class="num">0.78 PM &middot; 3.40 mo &middot; <strong>$8,822</strong> (7,49,843 INR)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>1. Source Lines of Code (SLOC) Breakdown</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Component / Language</th><th class="num">Files</th><th class="num">SLOC</th></tr></thead>
+        <tbody>
+          <tr><td>Web Frontend (<code>web/index.html</code>, <code>web/styles.css</code>, <code>web/app.js</code>)</td><td class="num">3</td><td class="num"><strong>733</strong></td></tr>
+          <tr><td>Rust (<code>crates/isekai-core</code>, <code>crates/isekai-wasm</code>)</td><td class="num">2</td><td class="num"><strong>373</strong></td></tr>
+          <tr><td>Manifests &amp; CI/CD</td><td class="num">5</td><td class="num"><strong>84</strong></td></tr>
+          <tr><td>Markdown &amp; Metadata (<code>README.md</code>, <code>.gitignore</code>, <code>LICENSE</code>)</td><td class="num">3</td><td class="num"><strong>40</strong></td></tr>
+          <tr class="highlight"><td><strong>Code, Configs &amp; Build Subtotal</strong></td><td class="num"><strong>10</strong></td><td class="num"><strong>1,190</strong></td></tr>
+          <tr><td><strong>All Tracked Text Total</strong></td><td class="num"><strong>13</strong></td><td class="num"><strong>1,230</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. COCOMO II.2000 &amp; COCOMO 81 Estimates &mdash; Code &amp; Configs (K = 1.190 KSLOC)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Model</th><th class="num">K</th><th class="num">Effort (PM)</th><th class="num">Hours (@152h)</th><th class="num">Schedule (mo)</th><th class="num">Team</th><th class="num">Cost (USD)</th><th class="num">Cost (INR)</th></tr></thead>
+        <tbody>
+          <tr><td>Basic COCOMO 81 &mdash; Organic</td><td class="num">1.190</td><td class="num">2.88</td><td class="num">437.9</td><td class="num">3.74</td><td class="num">0.77</td><td class="num"><strong>$32,411</strong></td><td class="num"><strong>27,54,907</strong></td></tr>
+          <tr><td>Basic COCOMO 81 &mdash; Semi-Detached</td><td class="num">1.190</td><td class="num">3.65</td><td class="num">554.1</td><td class="num">3.93</td><td class="num">0.93</td><td class="num"><strong>$41,010</strong></td><td class="num"><strong>34,85,823</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Nominal</td><td class="num">1.190</td><td class="num">3.56</td><td class="num">541.1</td><td class="num">5.50</td><td class="num">0.65</td><td class="num"><strong>$40,048</strong></td><td class="num"><strong>34,04,064</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Classical Calibrated</td><td class="num">1.190</td><td class="num">1.68</td><td class="num">255.6</td><td class="num">4.33</td><td class="num">0.39</td><td class="num"><strong>$18,915</strong></td><td class="num"><strong>16,07,790</strong></td></tr>
+          <tr class="highlight"><td>COCOMO II.2000 &mdash; AI-Tools Calibrated</td><td class="num">1.190</td><td class="num">0.76</td><td class="num">114.9</td><td class="num">3.36</td><td class="num">0.23</td><td class="num"><strong>$8,507</strong></td><td class="num"><strong>7,23,071</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. COCOMO II.2000 &amp; COCOMO 81 Estimates &mdash; All Tracked Text (K = 1.230 KSLOC)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Model</th><th class="num">K</th><th class="num">Effort (PM)</th><th class="num">Hours (@152h)</th><th class="num">Schedule (mo)</th><th class="num">Team</th><th class="num">Cost (USD)</th><th class="num">Cost (INR)</th></tr></thead>
+        <tbody>
+          <tr><td>Basic COCOMO 81 &mdash; Organic</td><td class="num">1.230</td><td class="num">2.98</td><td class="num">453.4</td><td class="num">3.79</td><td class="num">0.79</td><td class="num"><strong>$33,556</strong></td><td class="num"><strong>28,52,220</strong></td></tr>
+          <tr><td>Basic COCOMO 81 &mdash; Semi-Detached</td><td class="num">1.230</td><td class="num">3.78</td><td class="num">575.0</td><td class="num">3.98</td><td class="num">0.95</td><td class="num"><strong>$42,557</strong></td><td class="num"><strong>36,17,316</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Nominal</td><td class="num">1.230</td><td class="num">3.69</td><td class="num">561.1</td><td class="num">5.56</td><td class="num">0.66</td><td class="num"><strong>$41,531</strong></td><td class="num"><strong>35,30,103</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Classical Calibrated</td><td class="num">1.230</td><td class="num">1.74</td><td class="num">265.0</td><td class="num">4.38</td><td class="num">0.40</td><td class="num"><strong>$19,616</strong></td><td class="num"><strong>16,67,320</strong></td></tr>
+          <tr class="highlight"><td>COCOMO II.2000 &mdash; AI-Tools Calibrated</td><td class="num">1.230</td><td class="num">0.78</td><td class="num">119.2</td><td class="num">3.40</td><td class="num">0.23</td><td class="num"><strong>$8,822</strong></td><td class="num"><strong>7,49,843</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+<!-- BEGIN_BRAIN_DATA_ADDENDUM_HTML -->
+<section id="brain-data-addendum" class="card" style="max-width:1060px;margin:1.25rem auto;padding:1.25rem;border:1px solid rgba(128,128,128,0.28);border-radius:12px;">
+  <h2 style="margin-top:0;">Antigravity Brain Data &amp; AI Session Telemetry</h2>
+  <p class="sub">Measured from <code>.gemini/antigravity-cli/brain</code> across <strong>2</strong> session(s) for <a href="https://github.com/cyberia-org/isekaijapanese" target="_blank" rel="noopener"><code>cyberia-org/isekaijapanese</code></a> (225 KB on GitHub).</p>
+  <div class="table-wrap" style="overflow-x:auto;">
+    <table style="width:100%;border-collapse:collapse;">
+      <thead><tr><th>Metric</th><th class="num" style="text-align:right;">Value</th></tr></thead>
+      <tbody>
+        <tr><td>Deduplicated Brain Data</td><td class="num" style="text-align:right;"><strong>0.75 MB</strong> (767.7 KB)</td></tr>
+        <tr><td>Raw Brain On-Disk Footprint</td><td class="num" style="text-align:right;">0.97 MB</td></tr>
+        <tr><td>Estimated AI Tokens (<code>chars / 4</code>)</td><td class="num" style="text-align:right;"><strong>13,577</strong></td></tr>
+        <tr><td>Recorded Tool Calls</td><td class="num" style="text-align:right;">0</td></tr>
+        <tr><td>Brain Density (<code>KB / Code SLOC</code>)</td><td class="num" style="text-align:right;">0.72 KB/SLOC</td></tr>
+        <tr><td>COCOMO II.2000 AI-Tools Calibrated Cost</td><td class="num" style="text-align:right;"><strong>$7,247</strong> (6,16,014 INR)</td></tr>
+        <tr class="highlight"><td>Brain-Weighted Pro LLM Allocation (0.88%)</td><td class="num" style="text-align:right;"><strong>$3</strong> (264 INR)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<!-- END_BRAIN_DATA_ADDENDUM_HTML -->
+</body>
+</html>

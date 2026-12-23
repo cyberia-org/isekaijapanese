@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🌸 Isekai Japanese School (@IsekaiJapanese) — Alisa Saori</title>
+  <meta name="description" content="Isekai Japanese School ♡ Certified Teacher Vtuber (Alisa Saori). Magical &amp; fun Japanese lessons, live quizzes, and tea-time streams at 12:30 JST on YouTube &amp; Twitch." />
+  <meta property="og:title" content="Isekai Japanese School (@IsekaiJapanese) — Certified Teacher Vtuber" />
+  <meta property="og:description" content="Magical &amp; fun Japanese lessons by Alisa Saori — Pure Rust + WASM interactive lesson hub &amp; Japanese mini-quiz." />
+  <meta property="og:image" content="https://cyberia-org.github.io/isekaijapanese/assets/avatar.jpg" />
+  <link rel="icon" href="assets/avatar.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="emblem" aria-hidden="true">🌸</span>
+        <span>Isekai Japanese School</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#lessons">Lessons</a>
+        <a href="#quiz">Mini-Quiz</a>
+        <a href="#links">Links</a>
+        <a href="./cocomo.html">COCOMO</a>
+      </nav>
+      <span id="wasm-badge" class="wasm-badge" title="Runtime engine status">Loading WASM…</span>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="avatar-ring">
+        <img
+          id="hero-img"
+          src="assets/avatar.jpg"
+          alt="Alisa Saori — Isekai Japanese School (@IsekaiJapanese) VTuber avatar"
+          width="220"
+          height="220"
+          decoding="async"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="hero-copy">
+        <span class="handle-pill">@IsekaiJapanese · Certified Teacher Vtuber</span>
+        <h1 id="hero-title">Magical &amp; fun Japanese lessons with Alisa Saori.</h1>
+        <p class="hero-sub">
+          Welcome to <strong>Isekai Japanese School</strong>! Simultaneous live streams on YouTube &amp; Twitch from
+          <strong>12:30～ (JST)</strong> — covering Minna no Nihongo, onomatopoeia, kanji/kana, and cozy tea-time chats.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://www.youtube.com/@IsekaiJapanese" target="_blank" rel="noopener noreferrer">
+            ▶ Watch on YouTube
+          </a>
+          <a class="btn btn-secondary" href="https://www.twitch.tv/cafealisa" target="_blank" rel="noopener noreferrer">
+            ☕ Twitch (12:30 JST)
+          </a>
+          <a class="btn btn-ghost" href="https://lit.link/japaneseteachervtuber" target="_blank" rel="noopener noreferrer">
+            🔗 Link Hub
+          </a>
+          <a class="btn btn-ghost" href="https://www.youtube.com/channel/UCRFeskPspPBRGGJRc39NMDw/join" target="_blank" rel="noopener noreferrer">
+            💛 Join 1-on-1 Plans
+          </a>
+        </div>
+        <ul class="topic-pills" aria-label="Interests &amp; Topics">
+          <li>🍵 Tea Ceremony (10th Grade)</li>
+          <li>💐 Flower Arranging (7th Grade)</li>
+          <li>📚 Anime, Manga &amp; JLPT</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="lessons" class="section" aria-labelledby="lessons-title">
+      <div class="section-head">
+        <div>
+          <h2 id="lessons-title">Lessons, Quizzes &amp; Streams</h2>
+          <p class="section-sub">Filter recent @IsekaiJapanese uploads powered by Pure Rust + WebAssembly.</p>
+        </div>
+        <div class="checklist-bar" aria-live="polite">
+          <span>Study List: <strong id="playlist-count">0</strong> lessons</span>
+          <button id="clear-playlist" class="btn-mini" type="button">Clear</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div id="tabs" class="tabs" role="tablist" aria-label="Lesson categories"></div>
+        <label class="search-wrap" for="search">
+          <span class="sr-only">Search lessons</span>
+          <input id="search" type="search" placeholder="Search Minna, Kanji, Quiz, Tea…" autocomplete="off" />
+        </label>
+      </div>
+
+      <div id="lesson-grid" class="module-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="quiz" class="section" aria-labelledby="quiz-title">
+      <div class="quiz-card">
+        <div class="quiz-head">
+          <div>
+            <span class="quiz-kicker">Rust + WASM Interactive Practice</span>
+            <h2 id="quiz-title">Isekai Japanese Mini-Quiz</h2>
+          </div>
+          <div class="quiz-meta">
+            <span>Score: <strong id="quiz-score">0</strong> / <strong id="quiz-total-answered">0</strong></span>
+            <button id="quiz-next" class="btn-mini" type="button">Next Question →</button>
+          </div>
+        </div>
+        <p id="quiz-reading" class="quiz-reading"></p>
+        <p id="quiz-prompt" class="quiz-prompt"></p>
+        <div id="quiz-options" class="quiz-options"></div>
+        <p id="quiz-feedback" class="quiz-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="links" class="section" aria-labelledby="links-title">
+      <div class="location-card">
+        <div>
+          <span class="location-kicker">Official Channels · Alisa Saori</span>
+          <h2 id="links-title">Connect with Isekai Japanese School</h2>
+          <p class="location-addr">BlueSky, X, Threads, Japanese quizzes &amp; stream updates on lit.link · 1-on-1 speaking memberships on YouTube.</p>
+        </div>
+        <a class="btn btn-primary" href="https://lit.link/japaneseteachervtuber" target="_blank" rel="noopener noreferrer">
+          Open lit.link →
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Isekai Japanese School (@IsekaiJapanese) · Built with Pure Rust + WebAssembly by <a href="https://github.com/cyberia-org" target="_blank" rel="noopener noreferrer">cyberia-org</a>.</p>
+      <p>📊 <a href="./cocomo.html">COCOMO II.2000 Web Report</a> · <a href="https://github.com/cyberia-org/isekaijapanese/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener noreferrer">Markdown Report</a> · <a href="https://github.com/cyberia-org/isekaijapanese" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
